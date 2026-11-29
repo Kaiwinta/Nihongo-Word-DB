@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 ロングコビッド
-- **Reading:** ロングコビッド
-- **Translation:** long COVID, long-term effects of COVID-19
-- **Type:** medicine, noun
+### 🇯🇵 ステックガール
+- **Reading:** ステックガール
+- **Translation:** thin girl, thin woman
+- **Type:** loanword, rare term, noun
 
 ## Data Sources
 
