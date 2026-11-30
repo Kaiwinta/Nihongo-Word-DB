@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 ステックガール
-- **Reading:** ステックガール
-- **Translation:** thin girl, thin woman
-- **Type:** loanword, rare term, noun
+### 🇯🇵 仏の沙汰も銭
+- **Reading:** ほとけのさたもぜに
+- **Translation:** money talks, money is the key that opens all doors, even the Buddha's verdict is (decided by) money
+- **Type:** expression
 
 ## Data Sources
 
