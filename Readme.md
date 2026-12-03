@@ -4,9 +4,9 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 穴あけパンチ
-- **Reading:** あなあけパンチ
-- **Translation:** paper punch
+### 🇯🇵 射的屋
+- **Reading:** しゃてきや
+- **Translation:** shooting gallery
 - **Type:** noun
 
 ## Data Sources
