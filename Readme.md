@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 射的屋
-- **Reading:** しゃてきや
-- **Translation:** shooting gallery
-- **Type:** noun
+### 🇯🇵 ごね得
+- **Reading:** ごねどく
+- **Translation:** getting what one wants by complaining or grumbling, profiting by holding out or taking a hard line, getting more by raising a ruckus
+- **Type:** colloquial, noun
 
 ## Data Sources
 
