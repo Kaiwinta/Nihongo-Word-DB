@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 ごね得
-- **Reading:** ごねどく
-- **Translation:** getting what one wants by complaining or grumbling, profiting by holding out or taking a hard line, getting more by raising a ruckus
-- **Type:** colloquial, noun
+### 🇯🇵 洗車
+- **Reading:** せんしゃ
+- **Translation:** car washing
+- **Type:** noun, verb
 
 ## Data Sources
 
