@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 江戸の敵を長崎で討つ
-- **Reading:** えどのかたきをながさきでうつ
-- **Translation:** to hit someone where they least expect it, to take revenge on someone in an unlikely place, to get revenge on someone in a different contest, to attack the Edo enemy in Nagasaki
-- **Type:** expression, verb
+### 🇯🇵 マンマシンインターフェース
+- **Reading:** マンマシンインターフェース
+- **Translation:** man-machine interface, MMI
+- **Type:** computing, noun
 
 ## Data Sources
 
