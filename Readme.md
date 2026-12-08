@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 マンマシンインターフェース
-- **Reading:** マンマシンインターフェース
-- **Translation:** man-machine interface, MMI
-- **Type:** computing, noun
+### 🇯🇵 メーンマスト
+- **Reading:** メーンマスト
+- **Translation:** mainmast
+- **Type:** noun
 
 ## Data Sources
 
