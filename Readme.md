@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 メーンマスト
-- **Reading:** メーンマスト
-- **Translation:** mainmast
-- **Type:** noun
+### 🇯🇵 遣り様
+- **Reading:** やりよう
+- **Translation:** way of doing something
+- **Type:** kana-only, noun
 
 ## Data Sources
 
