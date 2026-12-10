@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 遣り様
-- **Reading:** やりよう
-- **Translation:** way of doing something
-- **Type:** kana-only, noun
+### 🇯🇵 コンチェルトグロッソ
+- **Reading:** コンチェルトグロッソ
+- **Translation:** concerto grosso
+- **Type:** music, noun
 
 ## Data Sources
 
