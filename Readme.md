@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 勤倹力行
-- **Reading:** きんけんりっこう
-- **Translation:** work hard and practice frugality
-- **Type:** expression, noun
+### 🇯🇵 ウーステッド
+- **Reading:** ウーステッド
+- **Translation:** worsted
+- **Type:** noun
 
 ## Data Sources
 
