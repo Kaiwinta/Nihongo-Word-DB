@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 自動切り替え
-- **Reading:** じどうきりかえ
-- **Translation:** automatic switchover, automatic cutover
-- **Type:** computing, noun
+### 🇯🇵 異状死
+- **Reading:** いじょうし
+- **Translation:** unnatural death
+- **Type:** noun
 
 ## Data Sources
 
