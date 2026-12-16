@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 異状死
-- **Reading:** いじょうし
-- **Translation:** unnatural death
-- **Type:** noun
+### 🇯🇵 頼うだ人
+- **Reading:** たのうだひと
+- **Translation:** my lord, my master, one's own lord, one's own master
+- **Type:** expression, noun
 
 ## Data Sources
 
