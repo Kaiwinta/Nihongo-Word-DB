@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 スッチー
-- **Reading:** スッチー
-- **Translation:** stewardess, (female) flight attendant
-- **Type:** slang, noun
+### 🇯🇵 辺り
+- **Reading:** わたり
+- **Translation:** neighbourhood, vicinity, nearby
+- **Type:** noun, noun-suffix, adverb, kana-only
 
 ## Data Sources
 
