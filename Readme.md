@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 じぇんこ
-- **Reading:** じぇんこ
-- **Translation:** money
-- **Type:** noun, dialect
+### 🇯🇵 触角
+- **Reading:** しょっかく
+- **Translation:** feeler, antenna
+- **Type:** noun
 
 ## Data Sources
 
