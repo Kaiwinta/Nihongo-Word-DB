@@ -4,9 +4,9 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 触角
-- **Reading:** しょっかく
-- **Translation:** feeler, antenna
+### 🇯🇵 考現学
+- **Reading:** こうげんがく
+- **Translation:** study of modern societies
 - **Type:** noun
 
 ## Data Sources
