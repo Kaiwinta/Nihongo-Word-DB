@@ -4,9 +4,9 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 考現学
-- **Reading:** こうげんがく
-- **Translation:** study of modern societies
+### 🇯🇵 安物
+- **Reading:** やすもの
+- **Translation:** cheap article, poor-quality article
 - **Type:** noun
 
 ## Data Sources
