@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 安物
-- **Reading:** やすもの
-- **Translation:** cheap article, poor-quality article
-- **Type:** noun
+### 🇯🇵 逆凸
+- **Reading:** ぎゃくとつ
+- **Translation:** calling someone during one's own livestream
+- **Type:** Internet slang, noun
 
 ## Data Sources
 
