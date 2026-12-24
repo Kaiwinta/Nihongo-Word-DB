@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 逆凸
-- **Reading:** ぎゃくとつ
-- **Translation:** calling someone during one's own livestream
-- **Type:** Internet slang, noun
+### 🇯🇵 流束
+- **Reading:** りゅうそく
+- **Translation:** flux
+- **Type:** physics, noun
 
 ## Data Sources
 
