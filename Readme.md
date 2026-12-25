@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 流束
-- **Reading:** りゅうそく
-- **Translation:** flux
-- **Type:** physics, noun
+### 🇯🇵 大型動物
+- **Reading:** おおがたどうぶつ
+- **Translation:** megafauna, large animal
+- **Type:** noun
 
 ## Data Sources
 
