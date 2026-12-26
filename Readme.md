@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 大型動物
-- **Reading:** おおがたどうぶつ
-- **Translation:** megafauna, large animal
-- **Type:** noun
+### 🇯🇵 網目錦蛇
+- **Reading:** あみめにしきへび
+- **Translation:** reticulated python (Python reticulatus)
+- **Type:** kana-only, noun
 
 ## Data Sources
 
