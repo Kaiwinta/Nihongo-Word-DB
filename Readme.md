@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 網目錦蛇
-- **Reading:** あみめにしきへび
-- **Translation:** reticulated python (Python reticulatus)
-- **Type:** kana-only, noun
+### 🇯🇵 分娩台
+- **Reading:** ぶんべんだい
+- **Translation:** (childbirth) delivery table, birthing table
+- **Type:** medicine, noun
 
 ## Data Sources
 
