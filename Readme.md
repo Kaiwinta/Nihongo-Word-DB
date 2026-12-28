@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 分娩台
-- **Reading:** ぶんべんだい
-- **Translation:** (childbirth) delivery table, birthing table
-- **Type:** medicine, noun
+### 🇯🇵 デュアルポートＲＡＭ
+- **Reading:** デュアルポートラム
+- **Translation:** dual-port RAM, dual-ported RAM
+- **Type:** computing, noun
 
 ## Data Sources
 
