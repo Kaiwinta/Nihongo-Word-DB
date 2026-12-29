@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 デュアルポートＲＡＭ
-- **Reading:** デュアルポートラム
-- **Translation:** dual-port RAM, dual-ported RAM
-- **Type:** computing, noun
+### 🇯🇵 会計検査院法
+- **Reading:** かいけいけんさいんほう
+- **Translation:** The Board of Audit Act
+- **Type:** law, noun
 
 ## Data Sources
 
