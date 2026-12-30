@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 会計検査院法
-- **Reading:** かいけいけんさいんほう
-- **Translation:** The Board of Audit Act
-- **Type:** law, noun
+### 🇯🇵 弾道ミサイル防衛
+- **Reading:** だんどうミサイルぼうえい
+- **Translation:** ballistic missile defence, ballistic missile defense
+- **Type:** noun
 
 ## Data Sources
 
