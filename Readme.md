@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 弾道ミサイル防衛
-- **Reading:** だんどうミサイルぼうえい
-- **Translation:** ballistic missile defence, ballistic missile defense
-- **Type:** noun
+### 🇯🇵 剛腹
+- **Reading:** ごうふく
+- **Translation:** obstinacy, stubbornness
+- **Type:** adjective, noun
 
 ## Data Sources
 
