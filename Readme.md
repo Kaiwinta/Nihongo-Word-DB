@@ -4,10 +4,10 @@ This database contains **216,381 words**.
 
 ## Word of the day
 
-### 🇯🇵 剛腹
-- **Reading:** ごうふく
-- **Translation:** obstinacy, stubbornness
-- **Type:** adjective, noun
+### 🇯🇵 アルメリア
+- **Reading:** アルメリア
+- **Translation:** thrift (Armeria maritima), sea thrift, sea pink
+- **Type:** noun
 
 ## Data Sources
 
